@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garima Negi | Porfolio</title>
+    <link rel="shortcut icon" href="./icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/7a458911c3.js" crossorigin="anonymous"></script>
+<body>
+    <div class="main">
+        <div id="header">
+            <div class="container">     
+                <nav>
+                    <img src="GarimaLogo.png" alt="Logo" class="logo">
+                        <ul id="sidemenu">
+                            <li><a href="#header">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#work">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <div class="cross"><i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i></div>
+                        </ul>
+                        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+                </nav>
+
+                <div class="header-text">
+                    <p>MERN Stack Developer</p>
+                    <h1>Hii, I'm <span>Garima<br>Negi</span> From India</h1>
+                </div>
+            </div>
+        </div>
+<!-----------------------------------About Section---------------------------------------->
+        <div id="about">
+            <div class="container">
+                <div class="row">
+
+                    <div class="about-col-1">
+                        <img src="me.jpg" alt="Garima Negi">
+                    </div>
+                    <div class="about-col-2">
+                        <h1 class="sub-title">About Me</h1><br>
+                        <p>I am pursuing B.Tech in Computer Science (AI & ML) at DBUU, where I am building a strong foundation in programming, algorithms, and intelligent systems. With a passion for web development, I am working toward becoming a MERN Stack Developer, focusing on technologies like JavaScript, React, Node.js, and MongoDB. I enjoy creating interactive, user-friendly applications and am particularly interested in integrating AI and ML concepts into modern web solutions to make them smarter and more impactful.<br>
+                        <br>Beyond academics, I actively work on personal projects that help me sharpen my problem-solving and coding skills, while also staying updated with the latest tech trends. My long-term goal is to contribute to innovative, scalable projects that combine creativity, technology, and data-driven insights, while growing into a well-rounded software engineer.</p>
+
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" data-tab="skills">Skills</p>
+                            <p class="tab-links" data-tab="experience">Experience</p>
+                            <p class="tab-links" data-tab="education">Education</p>
+                            </div>
+
+                        <div class="tab-contents active-tab" id="skills">
+                            <ul>
+                                <li><span>MERN Stack Developer</span><br>full-stack web developer</li>
+
+                                <li><span>UI/UX</span><br>Designing Web/App Interfaces</li>
+
+                                <li><span>AI & ML Enthusiast</span><br>builds systems that can think, learn, and improve automatically</li>
+                            </ul>
+                        </div>
+
+                            <div class="tab-contents" id="experience">
+                            <ul>
+                                <li><span>2025 - Current</span><br> 3 months intership at NEXZEM TECHNOLOGIES as MERN Stack intern</li>
+                                <li><span>2024</span><br> 1 month social intership at UBT CARE'S FOUNDATION</li>
+                            </ul>
+                        </div>
+
+                            <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>2023-27 - Current</span><br>Bachelor of technology in AIML<br><b>DEV BHOOMI UTTARAKHAND UNIVERSITY, DEHRADUN</b><br> 9.4 CGPA</li>
+                                <li><span>2023</span><br>Completed Schooling form Sunrise Academy, opposite DEAL, Dehradun.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+        </div>
+<!-- ---------------------------------Services---------------------------------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Servies</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>MERN Stack Development</h2>
+                    <p>Building dynamic and responsive web applications using MongoDB, Express.js, React, and Node.js.</p>
+                    <a href="#">Read More</a>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>UX/UI</h2>
+                    <p>Designing intuitive and engaging user interfaces to enhance user experience across web and mobile platforms.</p>
+                    <a href="#">Read More</a>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-robot"></i>
+                    <h2>AI & ML</h2>
+                    <p>Implementing machine learning algorithms and AI solutions to create intelligent applications that learn and adapt.</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- -----------------------------------My Work------------------------------------ -->
+    <div id="work">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="sundown.png" width="300" height="200" alt="Project 1">
+                    <div class="layer">
+                        <h3>Video Editing App Clone</h3>
+                        <p>Sundown Studio is a Brooklyn-based creative design and production agency, celebrated for immersive branded environments and design.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="futureflowai.png" width="300" height="200" alt="Project 2">
+                    <div class="layer">
+                        <h3>AI Calling Agent Clone</h3>
+                        <p>FutureFlow AI is a UK-based company offering AI-powered voice agents designed to automate and enhance lead nurturing and sales processes.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="gha.png" width="300" height="200" alt="Project 3">
+                    <div class="layer">
+                        <h3>Video Editing App Clone</h3>
+                        <p>It has services offerings to include Meta (Facebook & Instagram) advertising, content creation, funnel audits, and video production.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="pricingcards.png" width="300" height="200" alt="Project 4">
+                    <div class="layer">
+                        <h3>Pricing Cards</h3>
+                        <p>Made using HTML, CSS, and Javascript</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="passwordgenerator.png" width="300" height="200"  alt="Project 5">
+                    <div class="layer">
+                        <h3>Password Generator</h3>
+                        <p>Small Project while training</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="expensetracker.png" width="300" height="200"  alt="Project 6">
+                    <div class="layer">
+                        <h3>Expense Tracker </h3>
+                        <p>Responsive Website which will track your expense.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+<!-- ------------------------------Contact------------------------------------  -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>ngarima24@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+91 99978120</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/_negijii._?igsh=MWo3Nm9nczA5M2xtMA=="><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/garima-negi-a2a0b3301?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/GarimaNegi24"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://leetcode.com/u/ciQEi4uSvI/"><i class="fa-solid fa-code"></i></a>
+                    </div>
+                    <a href="#" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn2">Send Message</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+            </div>
+            <div class="copyright">
+                <p>Copyright &copy;2024 Garima Negi<i class="fa-solid fa-heart"></i>. All Rights Reserved.</p>
+            </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
